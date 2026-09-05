@@ -18,6 +18,7 @@ Personal [Claude Code](https://claude.com/claude-code) slash commands, shared in
 - **`/security`** — audits the described code or current changes (`/security [what]`) for auth gaps, input validation, secret exposure, dependency risk, and other OWASP-class vulnerabilities. Report-only by default; only fixes if explicitly asked.
 - **`/prompt`** — takes a rough idea (`/prompt <idea>`, e.g. "redesign my landing page"), explores the project just enough to ground it in specifics, and outputs a single detailed, copy-pasteable prompt for another command like `/implement` or `/fix`. Never does the work itself.
 - **`/todo`** — takes a rough idea (`/todo <idea>`), refines it into a concrete backlog entry grounded in the actual codebase, and adds it to the project's `TODO.md`/`BACKLOG.md` (matching its existing style), or creates a minimal `TODO.md` if none exists. Only touches that one file — no code, no other docs, no commits.
+- **`/readme`** — rewrites the project's `README.md` into a showcase README (`/readme [optional focus]`): centered logo with a light/dark variant, badge row, live-demo link, captioned screenshots from assets that actually exist, verified feature list, with the heavy setup detail (schema, migrations, deploy steps) preserved in `<details>` blocks. Verifies version/license/live URL rather than assuming them, and never invents screenshots or features. Only touches the README — no commits.
 
 `CLAUDE.md` is the global instructions file this setup uses to point Claude Code at the available commands.
 
@@ -39,4 +40,4 @@ Copy-Item commands\*.md "$env:USERPROFILE\.claude\commands\"
 Copy-Item CLAUDE.md "$env:USERPROFILE\.claude\CLAUDE.md"   # or merge into your existing global CLAUDE.md
 ```
 
-Commands are then available as `/release`, `/implement`, `/fix`, `/stale`, `/refresh`, `/uidesign`, `/list`, `/review`, `/test`, `/commit`, `/refactor`, `/security`, `/prompt`, and `/todo` in any repo.
+Commands are then available as `/release`, `/implement`, `/fix`, `/stale`, `/refresh`, `/uidesign`, `/list`, `/review`, `/test`, `/commit`, `/refactor`, `/security`, `/prompt`, `/todo`, and `/readme` in any repo.

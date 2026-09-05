@@ -10,3 +10,4 @@ Applies to every project on this machine (not just one specific repo). Specific 
 - `/stale` — audit whether CLAUDE.md/README/spec docs still match the actual code; reports drift, changes nothing. Works in any repo (`~/.claude/commands/stale.md`).
 - `/refresh` — fixes the drift `/stale` found: edits the docs to match reality. Works in any repo (`~/.claude/commands/refresh.md`).
 - `/todo` — refine a rough idea into a backlog entry and add it to the project's TODO/backlog file, creating one if none exists. Works in any repo (`~/.claude/commands/todo.md`).
+- `/readme` — rewrite the project's README into a showcase README (logo, badges, live demo, screenshots, features) without inventing claims or losing setup detail. Works in any repo (`~/.claude/commands/readme.md`).
