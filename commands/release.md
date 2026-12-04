@@ -22,6 +22,7 @@ Release the current changes in this repo. Follow these steps exactly:
 
 5. **Commit + push.**
    - One commit, a message in the style of the repo's existing commits (`git log --oneline` for inspiration) — factual, no fluff.
+   - No `Co-Authored-By: Claude …` trailer or any other Claude/AI attribution in the commit message.
    - Include only files related to the change (no blind `git add -A`/`git add .`).
    - Push to the branch tracking the remote (typically `main`), unless told otherwise.
 

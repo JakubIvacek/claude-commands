@@ -15,7 +15,7 @@ Follow these steps:
 
 4. **Stage deliberately.** Add specific files/paths by name; don't reach for blanket `git add -A`/`git add .` if the working tree has unrelated untracked content.
 
-5. **Write each commit message** following this repo's existing convention (check `git log` for the prevailing style — conventional-commit prefixes like `feat:`/`fix:`/`refactor:` if that's what's used). Focus the message on *why*, not a restatement of the diff.
+5. **Write each commit message** following this repo's existing convention (check `git log` for the prevailing style — conventional-commit prefixes like `feat:`/`fix:`/`refactor:` if that's what's used). Focus the message on *why*, not a restatement of the diff. Never add a `Co-Authored-By: Claude …` trailer or any other Claude/AI attribution.
 
 6. **Verify.** Run `git status` after committing to confirm the working tree is in the expected state and nothing was left uncommitted that should've been included (or vice versa).
 
