@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New `/do` command — like `/prompt`, but instead of handing back a prompt it does the work: explores the project, asks clarifying questions only on real forks, writes a TODO plan, and starts immediately with no approval gate, following `/implement`'s, `/fix`'s, or `/refactor`'s method depending on the task type. When asked to use agents, it splits the plan into subtasks and hands each to the best-fitting agent and model with the matching command.
+
 - New `/readme` command — turns a project's README into a showcase README (logo with light/dark variant, badges, live demo, screenshots, features) while preserving all existing setup detail in `<details>` blocks.
 
 - `/release` now creates a minimal `CHANGELOG.md` when documenting a change in a repo that has no backlog/todo file and no changelog yet, instead of silently skipping documentation.
